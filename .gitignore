@@ -19,3 +19,4 @@ env/
 # Build artifacts
 build/
 dist/
+proj_fixed.ipynb
