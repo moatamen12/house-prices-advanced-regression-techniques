@@ -100,7 +100,7 @@ The original columns used to build these features are then removed.
 | **XGBoost** | **0.0131** | **0.0789** | **0.9222** | **13,541** |
 
 Cross-validation RMSE (log scale) is 0.1183 for XGBoost and 0.1362 for Random Forest.
-
+Kaggile Score : 0.13323
 ## Conclusion
 
 XGBoost performs best on all the measures. It explains about 92% of the variation in the log prices, with an average error of about $13,500. Linear Regression comes second, slightly ahead of Random Forest, which suggests that much of the relationship between the prepared features and the log price is close to linear.
